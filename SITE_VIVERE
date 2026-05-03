@@ -1,0 +1,5 @@
+cd "https://github.com/Guilherme169/vivere-site.git"
+
+git remote add origin https://github.com/SEU_USUARIO/vivere-site.git
+git branch -M main
+git push -u origin main
